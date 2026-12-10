@@ -1,6 +1,6 @@
-# 🍳 Iksha Cooking Website
+# 🍳 Iksha Cooking Corner
 
-A modern and responsive cooking website built to showcase **Iksha Cooking's** YouTube content, recipes, and contact information in one place.
+A modern and responsive cooking website built to showcase **Iksha Cooking Corner** YouTube content, recipes, and contact information in one place.
 
 ## 🌐 Live Website
 
@@ -38,34 +38,6 @@ Website/
 │── package-lock.json
 │── .gitignore
 ```
-
-## 🚀 How to Run Locally
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/VedanshKhare1/Website.git
-```
-
-2. Install dependencies
-
-```bash
-npm install
-```
-
-3. Create a `.env` file
-
-```
-YOUTUBE_API_KEY=YOUR_API_KEY
-```
-
-4. Start the backend
-
-```bash
-node server.js
-```
-
-5. Open `index.html` in your browser.
 
 ## 📖 Recipe Book
 
